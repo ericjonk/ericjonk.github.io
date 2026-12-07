@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>La Bricothèque — Eric J. Kimbembe</title>
+    <meta name="description" data-i18n-content="brico.description" content="La Bricothèque: a tool-lending website for a neighbourhood association in Rouen, built in PHP and MySQL.">
+    <link rel="icon" href="../images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/theme.js"></script>
+</head>
+<body id="top">
+<div class="progress" aria-hidden="true"></div>
+
+<header>
+    <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme" data-i18n-aria-label="a11y.theme">
+        <span class="theme-toggle__dot"></span>
+    </button>
+    <button class="lang-toggle" type="button" lang="fr" aria-label="Version française">FR</button>
+    <nav class="headl" aria-label="Main left" data-i18n-aria-label="a11y.navLeft">
+        <a href="../index.html" data-i18n="nav.home">Home</a>
+        <a href="../index.html#about" data-i18n="nav.about">About</a>
+    </nav>
+    <a href="../index.html" class="logo" aria-label="Home" data-i18n-aria-label="nav.home"><img src="../images/logo.webp" alt="EJK"></a>
+    <nav class="headr" aria-label="Main right" data-i18n-aria-label="a11y.navRight">
+        <a href="../index.html#project" aria-current="true" data-i18n="nav.projects">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span>
+    </button>
+</header>
+
+<nav class="mobile-menu" aria-label="Mobile" data-i18n-aria-label="a11y.navMobile">
+    <a href="../index.html"><small>01</small><span data-i18n="nav.home">Home</span></a>
+    <a href="../index.html#about"><small>02</small><span data-i18n="nav.about">About</span></a>
+    <a href="../index.html#project"><small>03</small><span data-i18n="nav.projects">Projects</span></a>
+    <a href="../index.html#skills"><small>04</small><span data-i18n="nav.toolkit">Toolkit</span></a>
+    <a href="contact.html"><small>05</small>Contact</a>
+</nav>
+
+<main class="project">
+    <section class="project-hero">
+        <a href="../index.html#project" class="back" data-i18n="project.back"><span aria-hidden="true">←</span> All projects</a>
+        <p class="eyebrow" data-i18n="brico.eyebrow">Pair project · 2026</p>
+        <h1>
+            <span class="line"><span>La</span></span>
+            <span class="line"><span><em>Bricothèque</em></span></span>
+        </h1>
+        <p class="lead" data-i18n="brico.lead">A tool-lending website for a neighbourhood association in Rouen. Members browse the catalogue and book tools online; volunteers manage the tools, the loans and the late returns. Built in PHP and MySQL, without JavaScript.</p>
+        <dl class="facts">
+            <div><dt>Type</dt><dd data-i18n="brico.factType">Pair project, with Clément</dd></div>
+            <div><dt data-i18n="facts.client">Client</dt><dd data-i18n="brico.factClient">Tool library, Rouen (school brief)</dd></div>
+            <div><dt data-i18n="facts.stack">Stack</dt><dd>PHP, MySQL, HTML, CSS</dd></div>
+            <div><dt data-i18n="facts.duration">Duration</dt><dd data-i18n="brico.factDuration">One week</dd></div>
+        </dl>
+    </section>
+
+    <figure class="shot" data-reveal>
+        <div class="browser">
+                <div class="browser__bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img class="shot-only" src="../images/projects/brico-home.webp" alt="Home page of La Bricothèque with key figures about the association" data-i18n-alt="brico.shotHome" width="1600" height="900">
+            </div>
+    </figure>
+
+    <section class="project-block">
+        <div data-reveal>
+            <p class="eyebrow" data-i18n="velo.briefEyebrow">The brief</p>
+            <h2 class="h2aft" data-i18n="brico.briefTitle">From a paper notebook to a <em>website</em></h2>
+        </div>
+        <div class="project-block__text" data-reveal>
+            <p data-i18n="brico.brief">La Bricothèque lends drills, saws, sanders and garden tools to about sixty members, for €15 a year. Loans were written in a notebook at the workshop, and the association kept losing track of who had borrowed what. Members needed to book tools from home; volunteers needed to manage the catalogue, approve requests, record returns and spot late tools. The rules: PHP and MySQL, with no JavaScript and no framework.</p>
+        </div>
+    </section>
+
+    <section class="project-block project-block--stack">
+        <div data-reveal>
+            <p class="eyebrow" data-i18n="brico.builtEyebrow">What we built</p>
+            <h2 class="h2aft" data-i18n="brico.builtTitle">One site, <em>three kinds of users</em></h2>
+        </div>
+        <ul class="rows">
+            <li data-reveal><span class="rows__num">01</span><strong>Catalogue</strong><span class="rows__text" data-i18n="brico.catalogue">Every tool with its photo, category and availability, with a category filter, a search by name and 8 tools per page.</span></li>
+            <li data-reveal><span class="rows__num">02</span><strong data-i18n="brico.bookingName">Booking</strong><span class="rows__text" data-i18n="brico.booking">Members choose a copy and their pick-up and return days, limited to the workshop’s opening days. A volunteer then approves the request, and after the return the member can leave a review.</span></li>
+            <li data-reveal><span class="rows__num">03</span><strong data-i18n="brico.rulesName">Rules</strong><span class="rows__text" data-i18n="brico.rules">14 days maximum, 3 loans at once and no double booking. A member with a late tool can’t book again until it comes back.</span></li>
+            <li data-reveal><span class="rows__num">04</span><strong>Administration</strong><span class="rows__text" data-i18n="brico.admin">Volunteers add and edit tools with a photo, approve requests, record returns and see late loans with the number of days late.</span></li>
+            <li data-reveal><span class="rows__num">05</span><strong data-i18n="brico.securityName">Security</strong><span class="rows__text" data-i18n="brico.security">Hashed passwords, prepared SQL queries, escaped output, admin pages protected on the server, uploads checked as real images, and sign-in blocked after 3 failed attempts.</span></li>
+        </ul>
+    </section>
+
+    <section class="project-block">
+        <div data-reveal>
+            <p class="eyebrow" data-i18n="velo.howEyebrow">How it’s built</p>
+            <h2 class="h2aft" data-i18n="brico.howTitle">Designed on <em>paper first</em></h2>
+        </div>
+        <div class="project-block__text" data-reveal>
+            <p data-i18n="brico.how">We sketched every page on paper, then drew the database: six tables, with each tool split into copies so the same drill can exist three times, each with its own inventory number. Every page loads the same header, footer and functions file, so no block is repeated.</p>
+        </div>
+    </section>
+
+    <div class="gallery">
+        <figure class="shot" data-reveal>
+            <div class="paper"><img class="shot-only" src="../images/projects/brico-wireframes.webp" alt="Hand-drawn wireframes of every page of the site" data-i18n-alt="brico.shotWireframes" loading="lazy" width="1200" height="1572"></div>
+            <figcaption data-i18n="brico.captionWireframes">The wireframes, drawn by hand</figcaption>
+        </figure>
+        <figure class="shot" data-reveal>
+            <div class="paper"><img class="shot-only" src="../images/projects/brico-schema.webp" alt="Hand-drawn database schema with six tables" data-i18n-alt="brico.shotSchema" loading="lazy" width="1600" height="1136"></div>
+            <figcaption data-i18n="brico.captionSchema">The database schema, before Workbench</figcaption>
+        </figure>
+        <figure class="shot" data-reveal>
+            <div class="browser">
+                <div class="browser__bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img class="shot-only" src="../images/projects/brico-catalogue.webp" alt="Catalogue with category filters, search and availability badges" data-i18n-alt="brico.shotCatalogue" loading="lazy" width="1600" height="900">
+            </div>
+            <figcaption data-i18n="brico.captionCatalogue">The catalogue: filters, search and availability</figcaption>
+        </figure>
+        <figure class="shot" data-reveal>
+            <div class="browser">
+                <div class="browser__bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img class="shot-only" src="../images/projects/brico-booking.webp" alt="Tool page with the booking form" data-i18n-alt="brico.shotBooking" loading="lazy" width="1600" height="900">
+            </div>
+            <figcaption data-i18n="brico.captionBooking">Booking a copy on the opening days</figcaption>
+        </figure>
+        <figure class="shot" data-reveal>
+            <div class="browser">
+                <div class="browser__bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img class="shot-only" src="../images/projects/brico-loans.webp" alt="A member’s loans, with a late return highlighted" data-i18n-alt="brico.shotLoans" loading="lazy" width="1600" height="900">
+            </div>
+            <figcaption data-i18n="brico.captionLoans">A member’s loans, with a late return</figcaption>
+        </figure>
+        <figure class="shot" data-reveal>
+            <div class="browser">
+                <div class="browser__bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img class="shot-only" src="../images/projects/brico-admin.webp" alt="Administration page with requests, loans and late returns" data-i18n-alt="brico.shotAdmin" loading="lazy" width="1600" height="900">
+            </div>
+            <figcaption data-i18n="brico.captionAdmin">The volunteers’ view: requests and late returns</figcaption>
+        </figure>
+        <figure class="shot shot--phones" data-reveal>
+            <div class="phone"><img class="shot-only" src="../images/projects/brico-m-home.webp" alt="Home page on a phone" data-i18n-alt="phone.home" loading="lazy" width="440" height="958"></div>
+            <div class="phone"><img class="shot-only" src="../images/projects/brico-m-catalogue.webp" alt="Catalogue on a phone" data-i18n-alt="brico.phoneCatalogue" loading="lazy" width="440" height="958"></div>
+            <div class="phone"><img class="shot-only" src="../images/projects/brico-m-loans.webp" alt="A member’s loans on a phone" data-i18n-alt="brico.phoneLoans" loading="lazy" width="440" height="958"></div>
+            <figcaption data-i18n="brico.captionPhones">Home, catalogue and loans on a phone</figcaption>
+        </figure>
+    </div>
+
+    <div class="project-nav" data-reveal>
+        <a href="../index.html#project" class="button1 button1--ghost magnetic" data-i18n="project.backToProjects"><span aria-hidden="true">←</span> Back to projects</a>
+        <a href="contact.html" class="button1 magnetic" data-i18n="btn.contact">Contact me <span aria-hidden="true">→</span></a>
+    </div>
+</main>
+
+<a href="#top" class="to-top" aria-label="Back to top" data-i18n-aria-label="a11y.top">&uarr;</a>
+
+<footer>
+    <div class="footrow">
+        <p>© 2026 Eric Jonathan Kimbembe</p>
+        <p data-i18n="footer.made">Hand-coded with HTML, CSS &amp; JS</p>
+    </div>
+</footer>
+
+<script src="../js/lang.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
